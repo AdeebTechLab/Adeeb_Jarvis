@@ -1,0 +1,14 @@
+python-dotenv
+groq
+bs4
+pillow
+rich
+requests
+cohere
+ddgs
+selenium
+mtranslate
+pygame
+edge-tts
+PyQt5
+webdriver-manager
